@@ -1,5 +1,8 @@
 # llmac
 
+> [!NOTE]
+> This was made with [Claude Code](https://claude.com/claude-code) and Opus 4.8.
+
 Apple's on-device Foundation Models from the command line. Small, fast, no API key, no network.
 
 Inspired by [`llm`](https://llm.datasette.io/). Requires macOS 26 with Apple Intelligence enabled.
